@@ -109,6 +109,22 @@
         flex-direction: column;
         align-items: center;
         padding: 40px 4%;
+        gap: 40px;
+    }
+
+    .donate-left h1 {
+        font-size: 32px;
+    }
+
+    .donate-left p,
+    .donate-left ul {
+        font-size: 16px;
+    }
+
+    .donate-right {
+        width: 100%;
+        max-width: 400px;
+        padding: 20px;
     }
 }
 
@@ -117,7 +133,7 @@
     justify-content: center;
     align-items: flex-start;
     padding: 60px 5%;
-    gap: 10px;
+    gap: 20px;
 }
 
 .donate-box {
@@ -165,8 +181,8 @@
     left: 50%;
     transform: translateX(-50%);
     width: 85%;
-    padding: 2px;
-    font-size: 18px;
+    padding: 8px;
+    font-size: 16px;
     background: black;
     color: white;
     border: none;
@@ -184,8 +200,53 @@
         padding: 40px 4%;
     }
 
+    .donate-box {
+        padding: 30px;
+    }
+
     .donate-address-box {
         flex-direction: column;
         text-align: center;
+        gap: 20px;
+    }
+
+    .donate-box h2 {
+        font-size: 22px;
+    }
+
+    .donate-box p {
+        font-size: 16px;
+    }
+
+    .copy-btn {
+        width: 90%;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .donate-left h1 {
+        font-size: 28px;
+    }
+
+    .donate-left p,
+    .donate-left ul {
+        font-size: 15px;
+    }
+
+    .donate-right {
+        max-width: 350px;
+    }
+
+    .donate-box {
+        padding: 25px;
+    }
+
+    .donate-box h2 {
+        font-size: 20px;
+    }
+
+    .donate-box p {
+        font-size: 15px;
     }
 }

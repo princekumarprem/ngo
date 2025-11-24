@@ -4,7 +4,6 @@
     box-sizing: border-box;
 }
 
-/* SCROLLING TEXT */
 .scroll-text {
     width: 100%;
     background: white;
@@ -12,8 +11,11 @@
     overflow: hidden;
     white-space: nowrap;
     border-bottom: 2px solid #eee;
-    margin: 0;
-    /* ADD THIS - EXTRA GAP REMOVE */
+
+    margin-top: 0 !important;
+    /* SAME FIX */
+    padding-top: 0 !important;
+    /* SAME FIX */
 }
 
 .scroll-text p {
@@ -23,18 +25,11 @@
     color: #007bff;
     font-size: 18px;
     font-weight: bold;
+
+    margin-top: 0 !important;
+    /* No space before text */
+    padding-top: 0 !important;
 }
-
-@keyframes scroll-left {
-    0% {
-        transform: translateX(0);
-    }
-
-    100% {
-        transform: translateX(-100%);
-    }
-}
-
 
 @keyframes scroll-left {
     0% {

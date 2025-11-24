@@ -102,7 +102,7 @@
     font-size: 18px;
 }
 
-/* Social Icons */
+
 .social-icons i {
     font-size: 22px;
     margin-right: 12px;
@@ -114,4 +114,94 @@
 .social-icons i:hover {
     transform: scale(1.2);
     color: #e57c00;
+}
+
+
+
+
+.contact-header h2 {
+    font-size: 30px;
+}
+
+.contact-container {
+    grid-template-columns: 1fr;
+}
+
+
+@media (max-width: 600px) {
+
+    .contact-page {
+        padding: 40px 0;
+    }
+
+    .contact-header h2 {
+        font-size: 28px;
+    }
+
+    .contact-header p {
+        font-size: 15px;
+    }
+
+    .contact-container {
+        width: 92%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-form,
+    .contact-info {
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .contact-form form input,
+    .contact-form form textarea {
+        padding: 10px 12px;
+        font-size: 15px;
+    }
+
+    .contact-form button {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .contact-info p {
+        font-size: 14px;
+        gap: 8px;
+    }
+
+    .social-icons i {
+        font-size: 20px;
+        margin-right: 10px;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+
+    .contact-container {
+        width: 90%;
+        gap: 25px;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+
+    .contact-header h2 {
+        font-size: 32px;
+    }
+
+    .contact-form,
+    .contact-info {
+        padding: 25px;
+    }
+}
+
+
+@media (min-width: 900px) {
+    .contact-header h2 {
+        font-size: 36px;
+    }
+
+    .contact-container {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    }
 }

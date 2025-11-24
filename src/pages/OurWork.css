@@ -1,11 +1,15 @@
 .ourwork-page {
     width: 100%;
     font-family: "Poppins", sans-serif;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
 }
 
 .hero-section {
     position: relative;
     width: 100%;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
 }
 
 .hero-img {
@@ -41,8 +45,7 @@
 
 .description {
     max-width: 90%;
-    margin: auto;
-    margin-bottom: 40px;
+    margin: 20px auto 40px auto;
     color: #1f38d8;
     font-size: 17px;
     line-height: 28px;
@@ -81,7 +84,6 @@
     display: flex;
     align-items: center;
     justify-content: center;
-
     margin-bottom: 20px;
     transition: transform 0.3s ease;
 }
@@ -100,7 +102,19 @@
 }
 
 .lightgreen {
-    background: #a7e07b;
+    background: #8bc34a;
+}
+
+.orange {
+    background: #ff8800;
+}
+
+.skyblue {
+    background: #03a9f4;
+}
+
+.pink {
+    background: #e91e63;
 }
 
 .icon-img {
@@ -132,29 +146,6 @@
 .read-more:hover {
     text-decoration: underline;
     letter-spacing: 0.3px;
-}
-
-.icon-circle i {
-    font-size: 36px;
-    color: #fff;
-    line-height: 1;
-    display: block;
-}
-
-.orange {
-    background: #ff8800;
-}
-
-.skyblue {
-    background: #03a9f4;
-}
-
-.pink {
-    background: #e91e63;
-}
-
-.lightgreen {
-    background: #8bc34a;
 }
 
 .icon-circle i {

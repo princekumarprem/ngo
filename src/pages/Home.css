@@ -50,3 +50,50 @@
     font-size: 25px;
     margin: 10px 0;
 }
+
+@media (max-width: 900px) {
+    .hero-section {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .hero-left,
+    .hero-right {
+        width: 100%;
+        height: auto;
+    }
+
+    .hero-left {
+        height: 300px;
+    }
+
+    .hero-right {
+        padding: 30px 20px;
+    }
+
+    .hero-right h1 {
+        font-size: 32px;
+    }
+
+    .hero-right h3 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-left {
+        height: 240px;
+    }
+
+    .hero-right h1 {
+        font-size: 28px;
+    }
+
+    .hero-right h3 {
+        font-size: 18px;
+    }
+
+    .hero-right {
+        padding: 25px 15px;
+    }
+}
