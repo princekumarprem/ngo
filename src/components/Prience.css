@@ -1,0 +1,12 @@
+.marquee-box {
+    width: 100%;
+    background: #ffebf0;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.marquee-text {
+    font-size: 22px;
+    font-weight: bold;
+    color: #d6336c;
+}

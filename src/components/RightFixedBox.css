@@ -1,0 +1,34 @@
+.right-fixed-box {
+    position: fixed;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    z-index: 9999;
+}
+
+.right-fixed-box h4 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: black;
+}
+
+.right-fixed-box button {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+    background: #ff9900;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.right-fixed-box button:hover {
+    background: black;
+    color: white;
+}

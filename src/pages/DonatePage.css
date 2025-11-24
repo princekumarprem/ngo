@@ -1,0 +1,191 @@
+.donate-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 5%;
+    gap: 60px;
+    background: #f7f7f7;
+}
+
+.donate-left {
+    max-width: 500px;
+}
+
+.donate-left h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #222;
+}
+
+.donate-left p {
+    font-size: 18px;
+    margin-top: 15px;
+    color: #444;
+    line-height: 1.7;
+}
+
+.donate-left ul {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #333;
+}
+
+.donate-left ul li {
+    margin: 10px 0;
+}
+
+.donate-right {
+    width: 380px;
+    padding: 25px;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+.donate-right h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.donate-amount-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.donate-amount-buttons button {
+    flex: 1;
+    padding: 14px;
+    border: 2px solid #498bcd;
+    border-radius: 12px;
+    font-size: 18px;
+    background: #fafafa;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.donate-amount-buttons button.active,
+.donate-amount-buttons button:hover {
+    border-color: #47b7cb;
+    background: #ffedd0;
+}
+
+.donate-input {
+    width: 100%;
+    margin-top: 15px;
+    padding: 14px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.donate-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+.donate-now-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 15px;
+    border: none;
+    background: #ff9800;
+    color: white;
+    border-radius: 12px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.donate-now-btn:hover {
+    background: #4ec2da;
+}
+
+@media (max-width: 900px) {
+    .donate-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 4%;
+    }
+}
+
+.donate-info-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 5%;
+    gap: 10px;
+}
+
+.donate-box {
+    flex: 1;
+    padding: 40px;
+    border-radius: 15px;
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+
+.left-box {
+    background: #29c6f6;
+}
+
+.right-box {
+    background: #f25c42;
+}
+
+.donate-box h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.donate-box p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.donate-address-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    position: relative;
+}
+
+.copy-btn {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85%;
+    padding: 2px;
+    font-size: 18px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.copy-btn:hover {
+    opacity: 0.8;
+}
+
+@media (max-width: 900px) {
+    .donate-info-section {
+        flex-direction: column;
+        padding: 40px 4%;
+    }
+
+    .donate-address-box {
+        flex-direction: column;
+        text-align: center;
+    }
+}
